@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #222222;
+  margin: 0;
+}
+
+header {
+  background-color: #dbe9f7;
+  padding: 10px 20px;
+}
+
+/* Step 4: nav - inline-block and width of about 80% */
+nav {
+  background-color: #0b2545;
+  padding: 10px 20px;
+  display: inline-block;
+  width: 80%;
+}
+
+nav a {
+  color: #ffffff;
+}
+
+/* Step 5: descendant selector - only the image in the nav */
+nav img {
+  width: 10%;
+}
+
+main {
+  background-color: #f5f5f5;
+  font-size: 18px;
+  padding: 20px;
+}
+
+footer {
+  background-color: #0b2545;
+  color: #ffffff;
+  padding: 10px 20px;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+/* Step 3: existing li styling commented out
+li {
+  display: inline-block;
+  width: 200px;
+}
+*/
+
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #0b2545;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Step 6 and 8: two column grid, each column about 40% */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-around;
+  align-items: center;
+  row-gap: 20px;
+}
+
+/* Step 7: images in the grid class are 100% wide */
+.grid img {
+  width: 100%;
+}
+
+/* Step 9: flex class */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
